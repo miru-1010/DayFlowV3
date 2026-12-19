@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DAYFLOW</string>
+    <string name="widget_description">오늘의 일정과 할 일을 한눈에 보여줍니다.</string>
+    <string name="channel_reminder_name">일정·할 일 알림</string>
+    <string name="channel_reminder_desc">일정 시작, 출발, 준비물, 마감 알림</string>
+    <string name="channel_briefing_name">아침·저녁 브리핑</string>
+    <string name="channel_briefing_desc">하루 시작과 마무리 요약 알림</string>
+</resources>

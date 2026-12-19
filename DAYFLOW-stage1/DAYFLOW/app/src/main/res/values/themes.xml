@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 다크 기본. 실제 라이트/다크 전환은 Compose의 DayflowTheme에서 처리한다. -->
+    <style name="Theme.Dayflow" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0E1420</item>
+        <item name="android:colorBackground">#0E1420</item>
+        <item name="android:statusBarColor">#0E1420</item>
+        <item name="android:navigationBarColor">#0E1420</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
